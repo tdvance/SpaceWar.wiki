@@ -23,6 +23,13 @@ kbd Q E or 7 9 or mouse scroll wheel or game pad left stick up down
 left ctrl or right ctrl or enter or mouse left button or game pad left or right trigger
 
 
+##Fly By Wire
+
+Accelerate
+stop
+reverse
+rotate to where mouse points (view)
+fire
 
 
 
