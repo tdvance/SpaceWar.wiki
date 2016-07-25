@@ -25,15 +25,15 @@ left ctrl or right ctrl or enter or mouse left button or game pad left or right 
 
 ##Fly By Wire
 
-*Accelerate
+* Accelerate
 
-*stop
+* stop
 
-*reverse
+* reverse
 
-*rotate to where mouse points (view)
+* rotate to where mouse points (view)
 
-*fire
+* fire
 
 
 
